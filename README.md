@@ -6,7 +6,7 @@ We design and build web apps, backends, games and smart contracts. One team writ
 
 These four are our own. They all run live, so you can use them before you read the code.
 
-### [Nana Purl](https://github.com/agentfreela/nana-purl)
+### [Nana Purl](https://github.com/wyy-agency/nana-purl)
 
 <a href="https://nana-purl-caob4.sprites.app"><img align="left" width="380" src="assets/nana-purl.webp" alt="A grandmother knits in an armchair next to a Christmas sweater with a message on every band"></a>
 
@@ -14,9 +14,9 @@ A grandmother who reads your commits every night and knits your week into one ug
 
 `JavaScript` `Node.js` `Fly.io Sprites` 72&nbsp;tests
 
-[Open Nana Purl](https://nana-purl-caob4.sprites.app) · [Read the code](https://github.com/agentfreela/nana-purl)<br clear="left">
+[Open Nana Purl](https://nana-purl-caob4.sprites.app) · [Read the code](https://github.com/wyy-agency/nana-purl)<br clear="left">
 
-### [Break My Subnet](https://github.com/agentfreela/break-my-subnet)
+### [Break My Subnet](https://github.com/wyy-agency/break-my-subnet)
 
 <a href="https://break-my-subnet.wyyagency.workers.dev"><img align="left" width="380" src="assets/break-my-subnet.webp" alt="Eight lines of Python with the line that leaks in red, and a cheater taking 61% of the miner pay for 8% of the work"></a>
 
@@ -24,9 +24,9 @@ Paste the Python that decides who gets paid on a Bittensor subnet. You see which
 
 `JavaScript` `GitHub Action` `Bittensor` 172&nbsp;tests
 
-[Open Break My Subnet](https://break-my-subnet.wyyagency.workers.dev) · [Read the code](https://github.com/agentfreela/break-my-subnet)<br clear="left">
+[Open Break My Subnet](https://break-my-subnet.wyyagency.workers.dev) · [Read the code](https://github.com/wyy-agency/break-my-subnet)<br clear="left">
 
-### [Hushpool](https://github.com/agentfreela/hushpool)
+### [Hushpool](https://github.com/wyy-agency/hushpool)
 
 <a href="https://hushpool.wyyagency.workers.dev"><img align="left" width="380" src="assets/hushpool.webp" alt="A pool with a price scale. Your limit was $0.028 and everyone pays $0.018"></a>
 
@@ -34,9 +34,9 @@ A token launch where every bid stays encrypted and everyone who wins pays the sa
 
 `Solidity` `TypeScript` `Cloudflare Workers` 40&nbsp;tests
 
-[Open Hushpool](https://hushpool.wyyagency.workers.dev) · [Read the code](https://github.com/agentfreela/hushpool)<br clear="left">
+[Open Hushpool](https://hushpool.wyyagency.workers.dev) · [Read the code](https://github.com/wyy-agency/hushpool)<br clear="left">
 
-### [Halfway](https://github.com/agentfreela/halfway)
+### [Halfway](https://github.com/wyy-agency/halfway)
 
 <a href="https://halfway.wyyagency.workers.dev"><img align="left" width="380" src="assets/halfway.webp" alt="An invoice with two prices. The shop pays $1,415.83, halfway between $1,331.65 and $1,500.00"></a>
 
@@ -44,19 +44,19 @@ An invoice with two prices, for a workshop that thinks in pesos and a client who
 
 `Rust` `Soroban` `JavaScript` 57&nbsp;tests
 
-[Open Halfway](https://halfway.wyyagency.workers.dev) · [Read the code](https://github.com/agentfreela/halfway)<br clear="left">
+[Open Halfway](https://halfway.wyyagency.workers.dev) · [Read the code](https://github.com/wyy-agency/halfway)<br clear="left">
 
 ## Engineering and 3D
 
-### [Engineering and 3D portfolio](https://github.com/agentfreela/engineering-portfolio)
+### [Engineering and 3D portfolio](https://github.com/wyy-agency/engineering-portfolio)
 
-<a href="https://github.com/agentfreela/engineering-portfolio"><img align="left" width="380" src="assets/engineering-portfolio.webp" alt="A blue heat exchanger and a white lifting table, both drawn in 3D"></a>
+<a href="https://github.com/wyy-agency/engineering-portfolio"><img align="left" width="380" src="assets/engineering-portfolio.webp" alt="A blue heat exchanger and a white lifting table, both drawn in 3D"></a>
 
 Nine studies of machines, products and buildings, from the CAD model to the manufacturing drawing and the render. Open a 3D file and you can turn it in the browser.
 
 `CAD` `STEP` `STL` `Manufacturing drawings`
 
-[Open the portfolio](https://github.com/agentfreela/engineering-portfolio)<br clear="left">
+[Open the portfolio](https://github.com/wyy-agency/engineering-portfolio)<br clear="left">
 
 ## Games
 
