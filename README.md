@@ -60,7 +60,7 @@ Nine studies of machines, products and buildings, from the CAD model to the manu
 
 ## Games
 
-Short games that open in the browser, with nothing to install.
+Short games. Four of them open in the browser, with nothing to install, and Slow Miracle is a download for Windows.
 
 <p align="center">
   <a href="https://run.world/wyy_agency/sweep-softly"><img height="125" src="assets/games/sweep-softly.webp" alt="Cover of Sweep Softly"></a>
@@ -74,7 +74,7 @@ Short games that open in the browser, with nothing to install.
 - **[Do Not Shake Till Christmas](https://wyyagency.itch.io/do-not-shake-till-christmas)**<br>Shake the presents, guess each toy by its sound and hold still when Dad stops snoring
 - **[Slime Snow Day](https://run.world/wyy_agency/slime-snow-day)**<br>Throw slime at the snowdrifts and see which plushie comes out
 - **[Say Ten](https://wyyagency.itch.io/say-ten)**<br>Seven family photos, ten seconds each
-- **[Slow Miracle](https://wyyagency.itch.io/slow-miracle)**<br>A snail, seven lanes and one button
+- **[Slow Miracle](https://wyyagency.itch.io/slow-miracle)**<br>A snail, seven lanes and one button, for Windows
 
 ## What we can make for you
 
