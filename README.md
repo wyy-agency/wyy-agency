@@ -46,6 +46,24 @@ An invoice with two prices, for a workshop that thinks in pesos and a client who
 
 [Open Halfway](https://halfway.wyyagency.workers.dev) · [Read the code](https://github.com/agentfreela/halfway)<br clear="left">
 
+## Games
+
+Short games that open in the browser, with nothing to install.
+
+<p align="center">
+  <a href="https://run.world/wyy_agency/sweep-softly"><img height="125" src="assets/games/sweep-softly.webp" alt="Cover of Sweep Softly"></a>
+  <a href="https://wyyagency.itch.io/do-not-shake-till-christmas"><img height="125" src="assets/games/do-not-shake-till-christmas.webp" alt="Cover of Do Not Shake Till Christmas"></a>
+  <a href="https://run.world/wyy_agency/slime-snow-day"><img height="125" src="assets/games/slime-snow-day.webp" alt="Cover of Slime Snow Day"></a>
+  <a href="https://wyyagency.itch.io/say-ten"><img height="125" src="assets/games/say-ten.webp" alt="Cover of Say Ten"></a>
+  <a href="https://wyyagency.itch.io/slow-miracle"><img height="125" src="assets/games/slow-miracle.webp" alt="Cover of Slow Miracle"></a>
+</p>
+
+- **[Sweep Softly](https://run.world/wyy_agency/sweep-softly)**<br>Sweep the snow off the lost toys and tuck it back over whoever is asleep
+- **[Do Not Shake Till Christmas](https://wyyagency.itch.io/do-not-shake-till-christmas)**<br>Shake the presents, guess each toy by its sound and hold still when Dad stops snoring
+- **[Slime Snow Day](https://run.world/wyy_agency/slime-snow-day)**<br>Throw slime at the snowdrifts and see which plushie comes out
+- **[Say Ten](https://wyyagency.itch.io/say-ten)**<br>Seven family photos, ten seconds each
+- **[Slow Miracle](https://wyyagency.itch.io/slow-miracle)**<br>A snail, seven lanes and one button
+
 ## What we can make for you
 
 - **Web apps and backends** in PHP, Python, JavaScript, React and Node.js, with MySQL, REST APIs and online payment
