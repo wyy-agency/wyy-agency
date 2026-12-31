@@ -46,6 +46,18 @@ An invoice with two prices, for a workshop that thinks in pesos and a client who
 
 [Open Halfway](https://halfway.wyyagency.workers.dev) · [Read the code](https://github.com/agentfreela/halfway)<br clear="left">
 
+## Engineering and 3D
+
+### [Engineering and 3D portfolio](https://github.com/agentfreela/engineering-portfolio)
+
+<a href="https://github.com/agentfreela/engineering-portfolio"><img align="left" width="380" src="assets/engineering-portfolio.webp" alt="A blue heat exchanger and a white lifting table, both drawn in 3D"></a>
+
+Nine studies of machines, products and buildings, from the CAD model to the manufacturing drawing and the render. Open a 3D file and you can turn it in the browser.
+
+`CAD` `STEP` `STL` `Manufacturing drawings`
+
+[Open the portfolio](https://github.com/agentfreela/engineering-portfolio)<br clear="left">
+
 ## Games
 
 Short games that open in the browser, with nothing to install.
@@ -69,6 +81,7 @@ Short games that open in the browser, with nothing to install.
 - **Web apps and backends** in PHP, Python, JavaScript, React and Node.js, with MySQL, REST APIs and online payment
 - **Smart contracts** in Solidity and Rust, and reviews of contracts that already exist
 - **Browser games**, from the code to the art and the sound
+- **Engineering and 3D**, with CAD models, manufacturing drawings, assembly manuals, floor plans and renders
 - **Design** for interfaces, brands, packaging and social media
 - **Writing** for websites and documents, in English, Portuguese and Spanish
 
